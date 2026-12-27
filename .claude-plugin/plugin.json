@@ -1,0 +1,13 @@
+{
+  "name": "cxresearchlab",
+  "displayName": "CX Research Lab",
+  "version": "1.1.0",
+  "description": "Sourced records on customer support software from CX Research Lab: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for help articles and business reviews.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://cxresearchlab.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://cxresearchlab.com/privacy/"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cxresearchlab": {
+      "type": "http",
+      "url": "https://cxresearchlab.com/mcp"
+    }
+  }
+}
